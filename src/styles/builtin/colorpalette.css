@@ -1,0 +1,1092 @@
+:root {
+  --white: var(--base-white);
+  --white-0: var(--base-white);
+  --white-1: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --white-2: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --white-3: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --white-4: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --white-5: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --white-6: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --white-7: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --white-8: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --white-9: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --white-10: oklch(
+    from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  --black: var(--base-black);
+  --black-0: var(--base-black);
+  --black-1: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --black-2: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --black-3: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --black-4: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --black-5: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --black-6: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --black-7: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --black-8: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --black-9: oklch(
+    from var(--base-black) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --black-10: oklch(
+    from var(--base-black)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* PRIMARY: -10 to 10 range */
+  --primary: var(--base-primary);
+  --primary-0: var(--base-primary);
+  --primary-1: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --primary-2: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --primary-3: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --primary-4: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --primary-5: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --primary-6: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --primary-7: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --primary-8: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --primary-9: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --primary-10: oklch(
+    from var(--base-primary) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+      calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --primary--1: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --primary--2: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --primary--3: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --primary--4: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --primary--5: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --primary--6: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --primary--7: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --primary--8: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --primary--9: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --primary--10: oklch(
+    from var(--base-primary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* SECONDARY: -10 to 10 range */
+  --secondary: var(--base-secondary);
+  --secondary-0: var(--base-secondary);
+  --secondary-1: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --secondary-2: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --secondary-3: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --secondary-4: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --secondary-5: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --secondary-6: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --secondary-7: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --secondary-8: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --secondary-9: oklch(
+    from var(--base-secondary) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --secondary-10: oklch(
+    from var(--base-secondary)
+      calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --secondary--1: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --secondary--2: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --secondary--3: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --secondary--4: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --secondary--5: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --secondary--6: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --secondary--7: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --secondary--8: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --secondary--9: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --secondary--10: oklch(
+    from var(--base-secondary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* TERTIARY: -10 to 10 range */
+  --tertiary: var(--base-tertiary);
+  --tertiary-0: var(--base-tertiary);
+  --tertiary-1: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --tertiary-2: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --tertiary-3: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --tertiary-4: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --tertiary-5: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --tertiary-6: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --tertiary-7: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --tertiary-8: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --tertiary-9: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --tertiary-10: oklch(
+    from var(--base-tertiary) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+      calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --tertiary--1: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --tertiary--2: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --tertiary--3: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --tertiary--4: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --tertiary--5: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --tertiary--6: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --tertiary--7: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --tertiary--8: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --tertiary--9: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --tertiary--10: oklch(
+    from var(--base-tertiary)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* YELLOW: -10 to 10 range */
+  --yellow: var(--base-yellow);
+  --yellow-0: var(--base-yellow);
+  --yellow-1: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --yellow-2: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --yellow-3: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --yellow-4: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --yellow-5: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --yellow-6: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --yellow-7: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --yellow-8: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --yellow-9: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --yellow-10: oklch(
+    from var(--base-yellow) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --yellow--1: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --yellow--2: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --yellow--3: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --yellow--4: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --yellow--5: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --yellow--6: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --yellow--7: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --yellow--8: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --yellow--9: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --yellow--10: oklch(
+    from var(--base-yellow)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* GREEN: -10 to 10 range */
+  --green: var(--base-green);
+  --green-0: var(--base-green);
+  --green-1: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --green-2: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --green-3: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --green-4: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --green-5: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --green-6: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --green-7: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --green-8: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --green-9: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --green-10: oklch(
+    from var(--base-green) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --green--1: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --green--2: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --green--3: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --green--4: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --green--5: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --green--6: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --green--7: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --green--8: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --green--9: oklch(
+    from var(--base-green) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --green--10: oklch(
+    from var(--base-green)
+      calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+
+  /* RED: -10 to 10 range */
+  --red: var(--base-red);
+  --red-0: var(--base-red);
+  --red-1: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --red-2: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --red-3: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --red-4: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --red-5: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --red-6: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --red-7: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --red-8: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --red-9: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --red-10: oklch(
+    from var(--base-red) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+  --red--1: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+  );
+  --red--2: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+  );
+  --red--3: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+  );
+  --red--4: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+  );
+  --red--5: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+  );
+  --red--6: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+  );
+  --red--7: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+  );
+  --red--8: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+  );
+  --red--9: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+  );
+  --red--10: oklch(
+    from var(--base-red) calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%)
+      calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+  );
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --white: var(--base-black);
+    --white-0: var(--base-black);
+    --white-1: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --white-2: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --white-3: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --white-4: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --white-5: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --white-6: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --white-7: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --white-8: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --white-9: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --white-10: oklch(
+      from var(--base-black)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%)
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    --black: var(--base-white);
+    --black-0: var(--base-white);
+    --black-1: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --black-2: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --black-3: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --black-4: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --black-5: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --black-6: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --black-7: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --black-8: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --black-9: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --black-10: oklch(
+      from var(--base-white) calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+        calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* PRIMARY: -10 to 10 range (swapped in dark mode) */
+    --primary: var(--base-primary-dark);
+    --primary-0: var(--base-primary-dark);
+    --primary-1: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --primary-2: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --primary-3: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --primary-4: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --primary-5: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --primary-6: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --primary-7: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --primary-8: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --primary-9: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --primary-10: oklch(
+      from var(--base-primary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --primary--1: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --primary--2: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --primary--3: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --primary--4: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --primary--5: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --primary--6: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --primary--7: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --primary--8: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --primary--9: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --primary--10: oklch(
+      from var(--base-primary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* SECONDARY: -10 to 10 range (swapped in dark mode) */
+    --secondary: var(--base-secondary-dark);
+    --secondary-0: var(--base-secondary-dark);
+    --secondary-1: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --secondary-2: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --secondary-3: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --secondary-4: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --secondary-5: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --secondary-6: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --secondary-7: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --secondary-8: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --secondary-9: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --secondary-10: oklch(
+      from var(--base-secondary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --secondary--1: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --secondary--2: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --secondary--3: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --secondary--4: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --secondary--5: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --secondary--6: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --secondary--7: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --secondary--8: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --secondary--9: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --secondary--10: oklch(
+      from var(--base-secondary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* TERTIARY: -10 to 10 range (swapped in dark mode) */
+    --tertiary: var(--base-tertiary-dark);
+    --tertiary-0: var(--base-tertiary-dark);
+    --tertiary-1: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --tertiary-2: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --tertiary-3: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --tertiary-4: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --tertiary-5: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --tertiary-6: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --tertiary-7: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --tertiary-8: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --tertiary-9: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --tertiary-10: oklch(
+      from var(--base-tertiary-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --tertiary--1: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --tertiary--2: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --tertiary--3: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --tertiary--4: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --tertiary--5: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --tertiary--6: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --tertiary--7: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --tertiary--8: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --tertiary--9: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --tertiary--10: oklch(
+      from var(--base-tertiary-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* YELLOW: -10 to 10 range (swapped in dark mode) */
+    --yellow: var(--base-yellow-dark);
+    --yellow-0: var(--base-yellow-dark);
+    --yellow-1: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --yellow-2: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --yellow-3: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --yellow-4: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --yellow-5: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --yellow-6: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --yellow-7: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --yellow-8: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --yellow-9: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --yellow-10: oklch(
+      from var(--base-yellow-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --yellow--1: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --yellow--2: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --yellow--3: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --yellow--4: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --yellow--5: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --yellow--6: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --yellow--7: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --yellow--8: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --yellow--9: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --yellow--10: oklch(
+      from var(--base-yellow-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* GREEN: -10 to 10 range (swapped in dark mode) */
+    --green: var(--base-green-dark);
+    --green-0: var(--base-green-dark);
+    --green-1: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --green-2: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --green-3: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --green-4: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --green-5: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --green-6: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --green-7: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --green-8: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --green-9: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --green-10: oklch(
+      from var(--base-green-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --green--1: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --green--2: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --green--3: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --green--4: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --green--5: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --green--6: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --green--7: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --green--8: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --green--9: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --green--10: oklch(
+      from var(--base-green-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+
+    /* RED: -10 to 10 range (swapped in dark mode) */
+    --red: var(--base-red-dark);
+    --red-0: var(--base-red-dark);
+    --red-1: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --red-2: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --red-3: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --red-4: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --red-5: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --red-6: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --red-7: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --red-8: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --red-9: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --red-10: oklch(
+      from var(--base-red-dark)
+        calc(l + (1 - l) * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+    --red--1: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 1 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 1 / 100)) h
+    );
+    --red--2: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 4 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 4 / 100)) h
+    );
+    --red--3: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 9 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 9 / 100)) h
+    );
+    --red--4: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 16 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 16 / 100)) h
+    );
+    --red--5: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 25 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 25 / 100)) h
+    );
+    --red--6: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 36 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 36 / 100)) h
+    );
+    --red--7: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 49 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 49 / 100)) h
+    );
+    --red--8: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 64 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 64 / 100)) h
+    );
+    --red--9: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 81 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 81 / 100)) h
+    );
+    --red--10: oklch(
+      from var(--base-red-dark)
+        calc(l - l * calc(var(--color-max-luminosity-change) * 100 / 100) / 100%) calc(c * (1 - var(--color-max-chroma-reduction) / 100% * 100 / 100)) h
+    );
+  }
+}

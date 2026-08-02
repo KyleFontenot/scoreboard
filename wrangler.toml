@@ -1,0 +1,26 @@
+name = "<nameofd1>"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = ".svelte-kit/cloudflare"
+binding = "ASSETS"
+
+# Cloudflare Email Service — transactional send binding (no API keys).
+# One-time setup before this works in production:
+#   npx wrangler email sending enable <domain.com>
+#   npx wrangler pages secret put CONTACT_TO_EMAILS
+# CONTACT_TO_EMAILS accepts a comma-separated list: "a@example.com,b@example.com"
+# The `from` address must be on an onboarded domain.
+[[send_email]]
+name = "EMAIL"
+
+# D1 — durable record of every contact submission, stored before the email
+# is sent so a lead is never lost even if email delivery fails.
+# One-time setup:
+#   npx wrangler d1 create <nameofd1>   # paste the database_id below
+#   npx wrangler d1 migrations apply <nameofd1> --remote
+[[d1_databases]]
+binding = "DB"
+database_name = "<nameofd1>"
+database_id = "<REPLACE_WITH_ID_FROM_wrangler_d1_create>"
+migrations_dir = "migrations"

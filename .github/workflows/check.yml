@@ -1,0 +1,49 @@
+name: Check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    name: Svelte check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Run svelte-check
+        id: check
+        run: |
+          bunx svelte-kit sync
+          OUTPUT=$(bunx svelte-check --tsconfig ./tsconfig.json 2>&1) || true
+          echo "$OUTPUT"
+
+          ERRORS=$(echo "$OUTPUT"   | grep -oE '[0-9]+ error'   | grep -oE '[0-9]+' | tail -1)
+          WARNINGS=$(echo "$OUTPUT" | grep -oE '[0-9]+ warning' | grep -oE '[0-9]+' | tail -1)
+          ERRORS=${ERRORS:-0}
+          WARNINGS=${WARNINGS:-0}
+
+          echo "errors=$ERRORS"     >> "$GITHUB_OUTPUT"
+          echo "warnings=$WARNINGS" >> "$GITHUB_OUTPUT"
+
+      - name: Write job summary
+        run: |
+          {
+            echo "## Svelte Check Report"
+            echo ""
+            echo "| | Count |"
+            echo "|---|:---:|"
+            echo "| Errors | ${{ steps.check.outputs.errors }} |"
+            echo "| Warnings (includes a11y) | ${{ steps.check.outputs.warnings }} |"
+          } >> "$GITHUB_STEP_SUMMARY"

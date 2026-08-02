@@ -1,0 +1,47 @@
+:root {
+  --base-black: #23242a;
+  --base-black-chroma: #0b1238;
+
+  --base-white: #fff;
+  --base-white-chroma: #9babdf;
+  --base-primary: #596fc6;
+  --base-secondary: #cb5d4a;
+  --base-tertiary: #45ae46;
+
+  --base-red: #e74b18;
+  --base-green: #5dc03f;
+  --base-yellow: #f8da57;
+
+  --base-primary-dark: color-mix(in oklch, var(--base-primary), black 3%);
+  --base-secondary-dark: color-mix(in oklch, var(--base-secondary), black 3%);
+  --base-tertiary-dark: color-mix(in oklch, var(--base-tertiary), black 3%);
+  --base-red-dark: color-mix(in oklch, var(--base-red), black 3%);
+  --base-yellow-dark: color-mix(in oklch, var(--base-yellow), black 3%);
+  --base-green-dark: color-mix(in oklch, var(--base-green), black 3%);
+
+  --color-max-luminosity-change: 88%;
+
+  --color-max-chroma-reduction: 60%;
+
+  --basefontsize: 0.8rem;
+
+  --font-1: "Inter Variable", system-ui, sans-serif;
+  --font-2: "Inter Variable", system-ui, sans-serif;
+
+  --tableborderradius: 6px;
+  --tableborderwidth: 1px;
+}
+
+/* @font-face { */
+/*   font-family: "Latin-Wide"; */
+/*   src: url("/fonts/OPTILatin-Wide.otf") format("opentype"); */
+/* } */
+/**/
+/* @font-face { */
+/*   font-family: "Inter"; */
+/*   src: url("/fonts/Inter-VariableFont.ttf") format("truetype"); */
+/**/
+/*   font-display: swap; */
+/* } */
+
+

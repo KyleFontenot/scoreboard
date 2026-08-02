@@ -1,0 +1,58 @@
+/*
+ * Font setup
+ * ----------
+ * Default: Inter variable, self-hosted via @fontsource-variable/inter
+ * (imported from `(main)/+layout.svelte`). Zero external requests, one
+ * woff2 file covers all weights, font-display: swap is built in.
+ *
+ * To use your own font, pick ONE of the options below and update
+ * `--font-1` / `--font-2` in `variables.css` to match.
+ *
+ *
+ * Option A — another self-hosted font from Fontsource (recommended)
+ * -----------------------------------------------------------------
+ * 1. bun add -d @fontsource-variable/<name>      (or @fontsource/<name>)
+ * 2. In `(main)/+layout.svelte`, replace the Inter import with:
+ *      import "@fontsource-variable/<name>";
+ * 3. Set --font-1 in variables.css to the font's CSS family name.
+ *
+ *
+ * Option B — local font files in `static/fonts/`
+ * ----------------------------------------------
+ * Drop your woff2 files in `static/fonts/`, then uncomment and edit:
+ *
+ *   @font-face {
+ *     font-family: "My Font";
+ *     src: url("/fonts/MyFont-Regular.woff2") format("woff2");
+ *     font-weight: 400;
+ *     font-style: normal;
+ *     font-display: swap;
+ *   }
+ *   @font-face {
+ *     font-family: "My Font";
+ *     src: url("/fonts/MyFont-Bold.woff2") format("woff2");
+ *     font-weight: 700;
+ *     font-style: normal;
+ *     font-display: swap;
+ *   }
+ *
+ * Add a matching <link rel="preload"> in `app.html` for the weight used
+ * above the fold so the LCP text doesn't FOIT.
+ *
+ *
+ * Option C — Google Fonts CDN (NOT recommended for Lighthouse)
+ * ------------------------------------------------------------
+ * Costs an extra DNS lookup, TLS handshake, and a render-blocking CSS
+ * fetch. If you accept that trade-off, drop this in `app.html <head>`:
+ *
+ *   <link rel="preconnect" href="https://fonts.googleapis.com">
+ *   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ *   <link rel="preload" as="style"
+ *     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap">
+ *   <link rel="stylesheet" media="print" onload="this.media='all'"
+ *     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap">
+ *   <noscript>
+ *     <link rel="stylesheet"
+ *       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap">
+ *   </noscript>
+ */

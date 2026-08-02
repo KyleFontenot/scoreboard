@@ -1,0 +1,56 @@
+{
+	"name": "my-app",
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev --host",
+		"build": "vite build",
+		"preview": "vite preview --host",
+		"serve": "vite preview --host",
+		"commit": "git add --all && git cz",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"lint": "prettier --plugin-search-dir . --check .",
+		"format": "prettier --plugin-search-dir . --write ."
+
+		"cf:vars": "cp -n .dev.vars.example .dev.vars && echo 'Edit .dev.vars with real values before running cf:dev'",
+
+		"cf:setup:d1": "wrangler d1 create <nameofd1>",
+		"cf:setup:email": "wrangler email sending enable <domain.com>",
+
+		"cf:migrate:local": "wrangler d1 migrations apply <nameofd1> --local",
+		"cf:migrate:remote": "wrangler d1 migrations apply <nameofd1> --remote",
+
+		"cf:dev": "npm run build && wrangler pages dev .svelte-kit/cloudflare",
+		"cf:deploy": "npm run build && wrangler pages deploy .svelte-kit/cloudflare"
+	},
+	"devDependencies": {
+		"@cloudflare/vite-plugin": "^1.40.2",
+		"@fontsource-variable/inter": "^5.2.8",
+		"@sveltejs/adapter-auto": "^7.0.0",
+		"@sveltejs/adapter-cloudflare": "^7.2.8",
+		"@sveltejs/kit": "^2.49.0",
+		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"@types/cookie": "^1.0.0",
+		"browserslist": "^4.28.0",
+		"commitizen": "^4.3.1",
+		"lightningcss": "^1.30.2",
+		"open-props": "^1.7.16",
+		"postcss": "^8.5.6",
+		"postcss-jit-props": "^1.0.16",
+		"svelte": "^5.45.2",
+		"svelte-check": "^4.3.4",
+		"svelte-preprocess": "^6.0.3",
+		"vite": "npm:rolldown-vite@7.3.1"
+	},
+	"dependencies": {
+		"fontaine": "^0.7.0",
+		"svelte-kit-cookie-session": "^4.1.1",
+		"svelte-meta-tags": "^4.5.0"
+	},
+	"browserslist": [
+		"since 2020 and supports es6-module",
+		"not dead",
+		"not op_mini all"
+	]
+}

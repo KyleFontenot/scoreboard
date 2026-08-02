@@ -1,0 +1,77 @@
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+span,
+div,
+dl,
+dt {
+  color: var(--black);
+}
+
+h1 {
+  font-family: var(--font-family-1);
+  font-size: 3rem;
+  line-height: 3.6rem;
+  margin-top: 1.3rem;
+  margin-bottom: 1.8rem;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 2.2rem;
+  line-height: 2.5rem;
+  margin-top: 0.6rem;
+  margin-bottom: 1.4rem;
+  letter-spacing: 0.6px;
+}
+
+h3 {
+  font-size: 1.8rem;
+  line-height: 2.3rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+h4 {
+  font-size: 1.45rem;
+  line-height: 1.85rem;
+  margin-bottom: 0.6rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+  line-height: 1.85rem;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  line-height: 1.8rem;
+  text-indent: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--black);
+}
+
+a {
+  text-decoration: none;
+  color: hsl(var(--color1hsl));
+}
+
+strong {
+  font-weight: 500;
+}
+
+code {
+  font-family: monospace;
+  font-size: 88%;
+}
